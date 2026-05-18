@@ -1,1 +1,1 @@
-web: sh ./Docker/scripts/deploy_database.sh && npm run start:prod
+web: DOCKER_ENV=true bash ./Docker/scripts/deploy_database.sh && npm run start:prod
