@@ -2,4 +2,4 @@ build:
   docker:
     web: Dockerfile
 run:
-  web: /bin/bash -c "sh ./Docker/scripts/deploy_database.sh && npm run start:prod"
+  web: sh start.sh
