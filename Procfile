@@ -1,0 +1,1 @@
+web: sh ./Docker/scripts/deploy_database.sh && npm run start:prod
